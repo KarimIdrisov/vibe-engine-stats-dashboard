@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T06:14:56.232Z",
-  "updatedLabel": "01.01.2027, 13:14",
+  "updatedAt": "2027-01-01T08:22:13.759Z",
+  "updatedLabel": "01.01.2027, 15:22:13",
   "studioName": "Vibe Engine Games",
   "timezoneLabel": "Дананг (UTC+7)",
   "socials": {
@@ -19,19 +19,19 @@
     },
     "youtube": {
       "subs": 0,
-      "prev": null,
+      "prev": 0,
       "url": "https://www.youtube.com/channel/UCRlWq204pcCo3I75S3BURoQ"
     },
     "x": {
       "handle": "Reigen_art",
       "followers": 2,
-      "prev": null,
+      "prev": 2,
       "url": "https://x.com/Reigen_art"
     },
     "tiktok": {
       "handle": "vibeenginegames",
       "followers": 0,
-      "prev": null,
+      "prev": 0,
       "likes": 0,
       "url": "https://www.tiktok.com/@vibeenginegames"
     }
@@ -40,27 +40,104 @@
     {
       "id": "ai-startup-tycoon",
       "name": "AI Startup Tycoon",
-      "totalViews": 1368,
-      "totalViewsPrev": 19,
+      "totalViews": 1381,
+      "totalViewsPrev": 1369,
       "itch": {
         "views": 83,
-        "prevViews": null,
+        "prevViews": 83,
         "downloads": 2,
-        "prevDownloads": null,
+        "prevDownloads": 2,
         "purchases": 1,
-        "prevPurchases": null,
+        "prevPurchases": 1,
         "earnings": "$3.00",
         "url": "https://karimidrisov.itch.io/ai-startup-tycoon"
       },
       "steam": null,
       "platforms": {
+        "youtube": {
+          "summary": {
+            "ok": 8,
+            "total": 8,
+            "scheduled": 0,
+            "views": 328,
+            "prevViews": 321,
+            "likes": 3,
+            "err": ""
+          },
+          "items": [
+            {
+              "id": "NtocwH5wMXw",
+              "label": "It's like Game Dev Tycoon, but you build…",
+              "url": "https://www.youtube.com/watch?v=NtocwH5wMXw",
+              "views": 52,
+              "prevViews": 48,
+              "likes": 0
+            },
+            {
+              "id": "1SbmAq6p4M8",
+              "label": "How it works (2 min)",
+              "url": "https://www.youtube.com/watch?v=1SbmAq6p4M8",
+              "views": 18,
+              "prevViews": 16,
+              "likes": 0
+            },
+            {
+              "id": "Yl4-b302krI",
+              "label": "Short #4 (Viral Chatbot)",
+              "url": "https://www.youtube.com/watch?v=Yl4-b302krI",
+              "views": 89,
+              "prevViews": 89,
+              "likes": 1
+            },
+            {
+              "id": "JbtzhB8tuq4",
+              "label": "Gameplay (First Release to HQ)",
+              "url": "https://www.youtube.com/watch?v=JbtzhB8tuq4",
+              "views": 9,
+              "prevViews": 9,
+              "likes": 0
+            },
+            {
+              "id": "pEJUegXkDBo",
+              "label": "Trailer (Garage to HQ)",
+              "url": "https://www.youtube.com/watch?v=pEJUegXkDBo",
+              "views": 14,
+              "prevViews": 14,
+              "likes": 0
+            },
+            {
+              "id": "xiBTnx4GW-A",
+              "label": "Short #3 (Mascots & Co-op)",
+              "url": "https://www.youtube.com/watch?v=xiBTnx4GW-A",
+              "views": 18,
+              "prevViews": 18,
+              "likes": 0
+            },
+            {
+              "id": "VA3ODCJ4OZc",
+              "label": "Short #2 (Servers & Models)",
+              "url": "https://www.youtube.com/watch?v=VA3ODCJ4OZc",
+              "views": 19,
+              "prevViews": 19,
+              "likes": 0
+            },
+            {
+              "id": "2MOc1ofmrS0",
+              "label": "Short #1 (Garage to HQ)",
+              "url": "https://www.youtube.com/watch?v=2MOc1ofmrS0",
+              "views": 109,
+              "prevViews": 108,
+              "likes": 2
+            }
+          ]
+        },
         "itchForum": {
           "summary": {
             "ok": 1,
             "total": 1,
             "scheduled": 0,
-            "views": 134,
-            "prevViews": null,
+            "views": 137,
+            "prevViews": 135,
             "replies": 0
           },
           "items": [
@@ -68,8 +145,8 @@
               "id": "8009886",
               "label": "itch.io Форум",
               "url": "https://itch.io/t/8009886/ai-startup-tycoon-cozy-3d-ai-company-sim-free-2-year-browser-demo-windows-lan-co-op",
-              "views": 134,
-              "prevViews": null,
+              "views": 137,
+              "prevViews": 135,
               "replies": 0
             }
           ]
@@ -79,8 +156,8 @@
             "ok": 1,
             "total": 1,
             "scheduled": 0,
-            "views": 785,
-            "prevViews": null,
+            "views": 788,
+            "prevViews": 785,
             "likes": 1,
             "comments": 1,
             "favorites": 0
@@ -90,88 +167,11 @@
               "id": "5503605",
               "label": "DTF (Инди)",
               "url": "https://dtf.ru/5503605",
-              "views": 785,
-              "prevViews": null,
+              "views": 788,
+              "prevViews": 785,
               "likes": 1,
               "comments": 1,
               "favorites": 0
-            }
-          ]
-        },
-        "youtube": {
-          "summary": {
-            "ok": 8,
-            "total": 8,
-            "scheduled": 0,
-            "views": 321,
-            "prevViews": 19,
-            "likes": 3,
-            "err": ""
-          },
-          "items": [
-            {
-              "id": "1SbmAq6p4M8",
-              "label": "How it works (2 min)",
-              "url": "https://www.youtube.com/watch?v=1SbmAq6p4M8",
-              "views": 16,
-              "prevViews": null,
-              "likes": 0
-            },
-            {
-              "id": "JbtzhB8tuq4",
-              "label": "Gameplay (First Release to HQ)",
-              "url": "https://www.youtube.com/watch?v=JbtzhB8tuq4",
-              "views": 9,
-              "prevViews": null,
-              "likes": 0
-            },
-            {
-              "id": "pEJUegXkDBo",
-              "label": "Trailer (Garage to HQ)",
-              "url": "https://www.youtube.com/watch?v=pEJUegXkDBo",
-              "views": 14,
-              "prevViews": null,
-              "likes": 0
-            },
-            {
-              "id": "NtocwH5wMXw",
-              "label": "It's like Game Dev Tycoon, but you build…",
-              "url": "https://www.youtube.com/watch?v=NtocwH5wMXw",
-              "views": 48,
-              "prevViews": null,
-              "likes": 0
-            },
-            {
-              "id": "Yl4-b302krI",
-              "label": "Short #4 (Viral Chatbot)",
-              "url": "https://www.youtube.com/watch?v=Yl4-b302krI",
-              "views": 89,
-              "prevViews": null,
-              "likes": 1
-            },
-            {
-              "id": "xiBTnx4GW-A",
-              "label": "Short #3 (Mascots & Co-op)",
-              "url": "https://www.youtube.com/watch?v=xiBTnx4GW-A",
-              "views": 18,
-              "prevViews": 4,
-              "likes": 0
-            },
-            {
-              "id": "VA3ODCJ4OZc",
-              "label": "Short #2 (Servers & Models)",
-              "url": "https://www.youtube.com/watch?v=VA3ODCJ4OZc",
-              "views": 19,
-              "prevViews": 6,
-              "likes": 0
-            },
-            {
-              "id": "2MOc1ofmrS0",
-              "label": "Short #1 (Garage to HQ)",
-              "url": "https://www.youtube.com/watch?v=2MOc1ofmrS0",
-              "views": 108,
-              "prevViews": 9,
-              "likes": 2
             }
           ]
         },
@@ -181,7 +181,7 @@
             "total": 2,
             "scheduled": 0,
             "views": 45,
-            "prevViews": null,
+            "prevViews": 45,
             "likes": 1,
             "retweets": 0,
             "replies": 1,
@@ -193,7 +193,7 @@
               "label": "Pinned Video",
               "url": "https://x.com/Reigen_art/status/2137805114719224031",
               "views": 29,
-              "prevViews": null,
+              "prevViews": 29,
               "likes": 0,
               "retweets": 0,
               "replies": 1,
@@ -204,7 +204,7 @@
               "label": "4-Screenshot Grid",
               "url": "https://x.com/Reigen_art/status/2137805363626065978",
               "views": 16,
-              "prevViews": null,
+              "prevViews": 16,
               "likes": 1,
               "retweets": 0,
               "replies": 0,
@@ -218,7 +218,7 @@
             "total": 4,
             "scheduled": 0,
             "views": 0,
-            "prevViews": null,
+            "prevViews": 0,
             "likes": 0,
             "comments": 0,
             "shares": 0
@@ -229,7 +229,7 @@
               "label": "Short #1 (Garage to HQ)",
               "url": "https://www.tiktok.com/@vibeenginegames/video/7724623414941584648",
               "views": 0,
-              "prevViews": null,
+              "prevViews": 0,
               "likes": 0,
               "comments": 0,
               "shares": 0
@@ -239,7 +239,7 @@
               "label": "Short #3 (Mascots & Co-op)",
               "url": "https://www.tiktok.com/@vibeenginegames/video/7724624255425596680",
               "views": 0,
-              "prevViews": null,
+              "prevViews": 0,
               "likes": 0,
               "comments": 0,
               "shares": 0
@@ -249,7 +249,7 @@
               "label": "Short #4 (Servers on Fire)",
               "url": "https://www.tiktok.com/@vibeenginegames/video/7724624065402539265",
               "views": 0,
-              "prevViews": null,
+              "prevViews": 0,
               "likes": 0,
               "comments": 0,
               "shares": 0
@@ -259,7 +259,7 @@
               "label": "Short #2 (Real AI Chaos)",
               "url": "https://www.tiktok.com/@vibeenginegames/video/7724624171119971591",
               "views": 0,
-              "prevViews": null,
+              "prevViews": 0,
               "likes": 0,
               "comments": 0,
               "shares": 0
@@ -271,15 +271,15 @@
     {
       "id": "rally-point",
       "name": "Rally Point",
-      "totalViews": 2362,
-      "totalViewsPrev": null,
+      "totalViews": 2542,
+      "totalViewsPrev": 2362,
       "itch": {
         "views": 2,
-        "prevViews": null,
+        "prevViews": 2,
         "downloads": 0,
-        "prevDownloads": null,
+        "prevDownloads": 0,
         "purchases": 0,
-        "prevPurchases": null,
+        "prevPurchases": 0,
         "earnings": "",
         "url": "https://karimidrisov.itch.io/rally-point"
       },
@@ -290,8 +290,8 @@
             "ok": 2,
             "total": 2,
             "scheduled": 0,
-            "views": 2221,
-            "prevViews": null,
+            "views": 2401,
+            "prevViews": 2221,
             "likes": 15,
             "err": ""
           },
@@ -300,8 +300,8 @@
               "id": "PfN502nS1c8",
               "label": "Devlog #2 (Drones vs BTR)",
               "url": "https://www.youtube.com/watch?v=PfN502nS1c8",
-              "views": 1042,
-              "prevViews": null,
+              "views": 1222,
+              "prevViews": 1042,
               "likes": 7
             },
             {
@@ -309,7 +309,7 @@
               "label": "Devlog #1 (Bugs & 50 FPS)",
               "url": "https://www.youtube.com/watch?v=aktw4g1PnsA",
               "views": 1179,
-              "prevViews": null,
+              "prevViews": 1179,
               "likes": 8
             }
           ]
@@ -320,7 +320,7 @@
             "total": 2,
             "scheduled": 0,
             "views": 139,
-            "prevViews": null,
+            "prevViews": 139,
             "likes": 2,
             "retweets": 0,
             "replies": 2,
@@ -332,7 +332,7 @@
               "label": "Devlog #1 Video",
               "url": "https://x.com/Reigen_art/status/2138149739950690477",
               "views": 14,
-              "prevViews": null,
+              "prevViews": 14,
               "likes": 1,
               "retweets": 0,
               "replies": 1,
@@ -343,7 +343,7 @@
               "label": "Devlog #2 Video",
               "url": "https://x.com/Reigen_art/status/2138465884847120614",
               "views": 125,
-              "prevViews": null,
+              "prevViews": 125,
               "likes": 1,
               "retweets": 0,
               "replies": 1,
@@ -357,7 +357,7 @@
             "total": 2,
             "scheduled": 0,
             "views": 0,
-            "prevViews": null,
+            "prevViews": 0,
             "likes": 0,
             "comments": 0,
             "shares": 0
@@ -368,7 +368,7 @@
               "label": "Devlog #1 (Bugs & 50 FPS)",
               "url": "https://www.tiktok.com/@vibeenginegames/video/7724968676784491784",
               "views": 0,
-              "prevViews": null,
+              "prevViews": 0,
               "likes": 0,
               "comments": 0,
               "shares": 0
@@ -378,7 +378,7 @@
               "label": "Devlog #2 (Drones vs BTR)",
               "url": "https://www.tiktok.com/@vibeenginegames/video/7725293594499632390",
               "views": 0,
-              "prevViews": null,
+              "prevViews": 0,
               "likes": 0,
               "comments": 0,
               "shares": 0
