@@ -269,7 +269,7 @@ function renderHeaderAndKpis() {
     <div class="kpi-card">
       <div class="kpi-label">Подписчики</div>
       <div class="kpi-val-row"><span class="kpi-val">${fmtNum(tot.subs)}</span>${fmtDelta(tot.subs, tot.subsPrev)}</div>
-      <div class="kpi-sub">TG · DC · YT · X · TT</div>
+      <div class="kpi-sub">5 площадок</div>
     </div>
     <div class="kpi-card">
       <div class="kpi-label">itch.io</div>
@@ -332,7 +332,7 @@ function renderTrendChart() {
     : '';
 
   return `
-    <svg class="chart-svg" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-label="Тренд">
+    <svg class="chart-svg" viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid meet" aria-label="Тренд">
       <line x1="${padX}" y1="${h - padY}" x2="${w - padX}" y2="${h - padY}" stroke="rgba(148,163,184,0.2)" stroke-width="1"/>
       <line x1="${padX}" y1="${padY}" x2="${w - padX}" y2="${padY}" stroke="rgba(148,163,184,0.12)" stroke-dasharray="4 4" stroke-width="1"/>
       ${areaPath ? `<path d="${areaPath}" fill="${color}" fill-opacity="0.14"/>` : ''}
