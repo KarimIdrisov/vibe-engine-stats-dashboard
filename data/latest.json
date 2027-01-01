@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T12:00:41.536Z",
-  "updatedLabel": "01.01.2027, 19:00:41",
+  "updatedAt": "2027-01-01T12:31:55.670Z",
+  "updatedLabel": "01.01.2027, 19:31:55",
   "studioName": "Vibe Engine Games",
   "timezoneLabel": "Дананг (UTC+7)",
   "socials": {
@@ -40,10 +40,10 @@
     {
       "id": "ai-startup-tycoon",
       "name": "AI Startup Tycoon",
-      "totalViews": 1413,
+      "totalViews": 1415,
       "totalViewsPrev": 1369,
       "itch": {
-        "views": 85,
+        "views": 86,
         "prevViews": 83,
         "downloads": 2,
         "prevDownloads": 2,
@@ -136,7 +136,7 @@
             "ok": 1,
             "total": 1,
             "scheduled": 0,
-            "views": 139,
+            "views": 140,
             "prevViews": 135,
             "replies": 0
           },
@@ -145,7 +145,7 @@
               "id": "8009886",
               "label": "itch.io Форум",
               "url": "https://itch.io/t/8009886/ai-startup-tycoon-cozy-3d-ai-company-sim-free-2-year-browser-demo-windows-lan-co-op",
-              "views": 139,
+              "views": 140,
               "prevViews": 135,
               "replies": 0
             }
