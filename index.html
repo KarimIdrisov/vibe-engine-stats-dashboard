@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="dark light" />
+  <title>Vibe Engine Games — Статистика</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-dot" aria-hidden="true"></div>
+        <div>
+          <h1 id="studio-name">Vibe Engine Games</h1>
+          <div class="subtitle" id="updated-line">Загрузка статистики...</div>
+        </div>
+      </div>
+      <span class="source-badge" id="source-badge">—</span>
+    </header>
+
+    <section class="kpi-grid" id="kpi-grid"></section>
+
+    <nav class="tabs" id="tabs" aria-label="Разделы"></nav>
+
+    <main id="view"></main>
+
+    <footer class="footer">
+      <span id="footer-tz">Дананг (UTC+7)</span>
+      <span>•</span>
+      <span>Vibe Engine Stats</span>
+    </footer>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
