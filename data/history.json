@@ -1,7 +1,7 @@
 [
   {
     "date": "2027-01-01",
-    "updatedAt": "2027-01-01T08:22:13.759Z",
+    "updatedAt": "2027-01-01T12:00:41.536Z",
     "socials": {
       "tg": 1,
       "dc": 1,
@@ -11,17 +11,17 @@
     },
     "projects": {
       "ai-startup-tycoon": {
-        "totalViews": 1381,
-        "ytViews": 328,
+        "totalViews": 1413,
+        "ytViews": 356,
         "ttViews": 0,
         "xViews": 45,
         "dtfViews": 788,
-        "itchViews": 83,
+        "itchViews": 85,
         "itchDownloads": 2
       },
       "rally-point": {
-        "totalViews": 2542,
-        "ytViews": 2401,
+        "totalViews": 2552,
+        "ytViews": 2411,
         "ttViews": 0,
         "xViews": 139,
         "dtfViews": 0,
