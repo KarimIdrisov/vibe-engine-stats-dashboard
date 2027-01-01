@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T08:22:13.759Z",
-  "updatedLabel": "01.01.2027, 15:22:13",
+  "updatedAt": "2027-01-01T12:00:41.536Z",
+  "updatedLabel": "01.01.2027, 19:00:41",
   "studioName": "Vibe Engine Games",
   "timezoneLabel": "Дананг (UTC+7)",
   "socials": {
@@ -40,10 +40,10 @@
     {
       "id": "ai-startup-tycoon",
       "name": "AI Startup Tycoon",
-      "totalViews": 1381,
+      "totalViews": 1413,
       "totalViewsPrev": 1369,
       "itch": {
-        "views": 83,
+        "views": 85,
         "prevViews": 83,
         "downloads": 2,
         "prevDownloads": 2,
@@ -59,7 +59,7 @@
             "ok": 8,
             "total": 8,
             "scheduled": 0,
-            "views": 328,
+            "views": 356,
             "prevViews": 321,
             "likes": 3,
             "err": ""
@@ -69,7 +69,7 @@
               "id": "NtocwH5wMXw",
               "label": "It's like Game Dev Tycoon, but you build…",
               "url": "https://www.youtube.com/watch?v=NtocwH5wMXw",
-              "views": 52,
+              "views": 59,
               "prevViews": 48,
               "likes": 0
             },
@@ -77,7 +77,7 @@
               "id": "1SbmAq6p4M8",
               "label": "How it works (2 min)",
               "url": "https://www.youtube.com/watch?v=1SbmAq6p4M8",
-              "views": 18,
+              "views": 20,
               "prevViews": 16,
               "likes": 0
             },
@@ -93,7 +93,7 @@
               "id": "JbtzhB8tuq4",
               "label": "Gameplay (First Release to HQ)",
               "url": "https://www.youtube.com/watch?v=JbtzhB8tuq4",
-              "views": 9,
+              "views": 11,
               "prevViews": 9,
               "likes": 0
             },
@@ -101,7 +101,7 @@
               "id": "pEJUegXkDBo",
               "label": "Trailer (Garage to HQ)",
               "url": "https://www.youtube.com/watch?v=pEJUegXkDBo",
-              "views": 14,
+              "views": 15,
               "prevViews": 14,
               "likes": 0
             },
@@ -125,7 +125,7 @@
               "id": "2MOc1ofmrS0",
               "label": "Short #1 (Garage to HQ)",
               "url": "https://www.youtube.com/watch?v=2MOc1ofmrS0",
-              "views": 109,
+              "views": 125,
               "prevViews": 108,
               "likes": 2
             }
@@ -136,7 +136,7 @@
             "ok": 1,
             "total": 1,
             "scheduled": 0,
-            "views": 137,
+            "views": 139,
             "prevViews": 135,
             "replies": 0
           },
@@ -145,7 +145,7 @@
               "id": "8009886",
               "label": "itch.io Форум",
               "url": "https://itch.io/t/8009886/ai-startup-tycoon-cozy-3d-ai-company-sim-free-2-year-browser-demo-windows-lan-co-op",
-              "views": 137,
+              "views": 139,
               "prevViews": 135,
               "replies": 0
             }
@@ -271,7 +271,7 @@
     {
       "id": "rally-point",
       "name": "Rally Point",
-      "totalViews": 2542,
+      "totalViews": 2552,
       "totalViewsPrev": 2362,
       "itch": {
         "views": 2,
@@ -290,7 +290,7 @@
             "ok": 2,
             "total": 2,
             "scheduled": 0,
-            "views": 2401,
+            "views": 2411,
             "prevViews": 2221,
             "likes": 15,
             "err": ""
@@ -300,7 +300,7 @@
               "id": "PfN502nS1c8",
               "label": "Devlog #2 (Drones vs BTR)",
               "url": "https://www.youtube.com/watch?v=PfN502nS1c8",
-              "views": 1222,
+              "views": 1224,
               "prevViews": 1042,
               "likes": 7
             },
@@ -308,7 +308,7 @@
               "id": "aktw4g1PnsA",
               "label": "Devlog #1 (Bugs & 50 FPS)",
               "url": "https://www.youtube.com/watch?v=aktw4g1PnsA",
-              "views": 1179,
+              "views": 1187,
               "prevViews": 1179,
               "likes": 8
             }
