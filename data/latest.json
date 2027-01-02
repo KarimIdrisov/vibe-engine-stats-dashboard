@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T02:58:45.159Z",
-  "updatedLabel": "02.01.2027, 09:58:45",
+  "updatedAt": "2027-01-02T06:07:50.705Z",
+  "updatedLabel": "02.01.2027, 13:07:50",
   "studioName": "Vibe Engine Games",
   "timezoneLabel": "Дананг (UTC+7)",
   "socials": {
@@ -40,10 +40,10 @@
     {
       "id": "ai-startup-tycoon",
       "name": "AI Startup Tycoon",
-      "totalViews": 1485,
+      "totalViews": 1492,
       "totalViewsPrev": 1369,
       "itch": {
-        "views": 95,
+        "views": 96,
         "prevViews": 83,
         "downloads": 2,
         "prevDownloads": 2,
@@ -59,7 +59,7 @@
             "ok": 1,
             "total": 1,
             "scheduled": 0,
-            "views": 145,
+            "views": 146,
             "prevViews": 135,
             "replies": 0
           },
@@ -68,7 +68,7 @@
               "id": "8009886",
               "label": "itch.io Форум",
               "url": "https://itch.io/t/8009886/ai-startup-tycoon-cozy-3d-ai-company-sim-free-2-year-browser-demo-windows-lan-co-op",
-              "views": 145,
+              "views": 146,
               "prevViews": 135,
               "replies": 0
             }
@@ -103,7 +103,7 @@
             "ok": 8,
             "total": 8,
             "scheduled": 0,
-            "views": 398,
+            "views": 401,
             "prevViews": 321,
             "likes": 3,
             "err": ""
@@ -121,7 +121,7 @@
               "id": "JbtzhB8tuq4",
               "label": "Gameplay (First Release to HQ)",
               "url": "https://www.youtube.com/watch?v=JbtzhB8tuq4",
-              "views": 11,
+              "views": 12,
               "prevViews": 9,
               "likes": 0
             },
@@ -145,7 +145,7 @@
               "id": "Yl4-b302krI",
               "label": "Short #4 (Viral Chatbot)",
               "url": "https://www.youtube.com/watch?v=Yl4-b302krI",
-              "views": 88,
+              "views": 89,
               "prevViews": 89,
               "likes": 1
             },
@@ -169,7 +169,7 @@
               "id": "2MOc1ofmrS0",
               "label": "Short #1 (Garage to HQ)",
               "url": "https://www.youtube.com/watch?v=2MOc1ofmrS0",
-              "views": 148,
+              "views": 149,
               "prevViews": 108,
               "likes": 2
             }
@@ -180,7 +180,7 @@
             "ok": 2,
             "total": 2,
             "scheduled": 0,
-            "views": 56,
+            "views": 58,
             "prevViews": 45,
             "likes": 1,
             "retweets": 0,
@@ -192,7 +192,7 @@
               "id": "2137805114719224031",
               "label": "Pinned Video",
               "url": "https://x.com/Reigen_art/status/2137805114719224031",
-              "views": 35,
+              "views": 37,
               "prevViews": 29,
               "likes": 0,
               "retweets": 0,
@@ -271,7 +271,7 @@
     {
       "id": "rally-point",
       "name": "Rally Point",
-      "totalViews": 3701,
+      "totalViews": 3858,
       "totalViewsPrev": 2362,
       "itch": {
         "views": 3,
@@ -287,20 +287,28 @@
       "platforms": {
         "youtube": {
           "summary": {
-            "ok": 3,
-            "total": 3,
+            "ok": 4,
+            "total": 4,
             "scheduled": 0,
-            "views": 3548,
+            "views": 3705,
             "prevViews": 2221,
-            "likes": 25,
+            "likes": 26,
             "err": ""
           },
           "items": [
             {
+              "id": "jNio8e_baSc",
+              "label": "5 drivable vehicles for our first faction…",
+              "url": "https://www.youtube.com/watch?v=jNio8e_baSc",
+              "views": 156,
+              "prevViews": null,
+              "likes": 1
+            },
+            {
               "id": "xBhFmznPOlA",
               "label": "10 roles, 11 weapons: our first faction ·…",
               "url": "https://www.youtube.com/watch?v=xBhFmznPOlA",
-              "views": 1130,
+              "views": 1131,
               "prevViews": null,
               "likes": 10
             },
