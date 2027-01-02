@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T17:03:33.531Z",
-  "updatedLabel": "02.01.2027, 00:03:33",
+  "updatedAt": "2027-01-02T02:58:45.159Z",
+  "updatedLabel": "02.01.2027, 09:58:45",
   "studioName": "Vibe Engine Games",
   "timezoneLabel": "Дананг (UTC+7)",
   "socials": {
@@ -40,10 +40,10 @@
     {
       "id": "ai-startup-tycoon",
       "name": "AI Startup Tycoon",
-      "totalViews": 1435,
+      "totalViews": 1485,
       "totalViewsPrev": 1369,
       "itch": {
-        "views": 90,
+        "views": 95,
         "prevViews": 83,
         "downloads": 2,
         "prevDownloads": 2,
@@ -54,40 +54,68 @@
       },
       "steam": null,
       "platforms": {
+        "itchForum": {
+          "summary": {
+            "ok": 1,
+            "total": 1,
+            "scheduled": 0,
+            "views": 145,
+            "prevViews": 135,
+            "replies": 0
+          },
+          "items": [
+            {
+              "id": "8009886",
+              "label": "itch.io Форум",
+              "url": "https://itch.io/t/8009886/ai-startup-tycoon-cozy-3d-ai-company-sim-free-2-year-browser-demo-windows-lan-co-op",
+              "views": 145,
+              "prevViews": 135,
+              "replies": 0
+            }
+          ]
+        },
+        "dtf": {
+          "summary": {
+            "ok": 1,
+            "total": 1,
+            "scheduled": 0,
+            "views": 791,
+            "prevViews": 785,
+            "likes": 1,
+            "comments": 1,
+            "favorites": 0
+          },
+          "items": [
+            {
+              "id": "5503605",
+              "label": "DTF (Инди)",
+              "url": "https://dtf.ru/5503605",
+              "views": 791,
+              "prevViews": 785,
+              "likes": 1,
+              "comments": 1,
+              "favorites": 0
+            }
+          ]
+        },
         "youtube": {
           "summary": {
             "ok": 8,
             "total": 8,
             "scheduled": 0,
-            "views": 370,
+            "views": 398,
             "prevViews": 321,
             "likes": 3,
             "err": ""
           },
           "items": [
             {
-              "id": "NtocwH5wMXw",
-              "label": "It's like Game Dev Tycoon, but you build…",
-              "url": "https://www.youtube.com/watch?v=NtocwH5wMXw",
-              "views": 64,
-              "prevViews": 48,
-              "likes": 0
-            },
-            {
               "id": "1SbmAq6p4M8",
               "label": "How it works (2 min)",
               "url": "https://www.youtube.com/watch?v=1SbmAq6p4M8",
-              "views": 20,
+              "views": 24,
               "prevViews": 16,
               "likes": 0
-            },
-            {
-              "id": "Yl4-b302krI",
-              "label": "Short #4 (Viral Chatbot)",
-              "url": "https://www.youtube.com/watch?v=Yl4-b302krI",
-              "views": 90,
-              "prevViews": 89,
-              "likes": 1
             },
             {
               "id": "JbtzhB8tuq4",
@@ -101,9 +129,25 @@
               "id": "pEJUegXkDBo",
               "label": "Trailer (Garage to HQ)",
               "url": "https://www.youtube.com/watch?v=pEJUegXkDBo",
-              "views": 15,
+              "views": 17,
               "prevViews": 14,
               "likes": 0
+            },
+            {
+              "id": "NtocwH5wMXw",
+              "label": "It's like Game Dev Tycoon, but you build…",
+              "url": "https://www.youtube.com/watch?v=NtocwH5wMXw",
+              "views": 73,
+              "prevViews": 48,
+              "likes": 0
+            },
+            {
+              "id": "Yl4-b302krI",
+              "label": "Short #4 (Viral Chatbot)",
+              "url": "https://www.youtube.com/watch?v=Yl4-b302krI",
+              "views": 88,
+              "prevViews": 89,
+              "likes": 1
             },
             {
               "id": "xiBTnx4GW-A",
@@ -125,53 +169,9 @@
               "id": "2MOc1ofmrS0",
               "label": "Short #1 (Garage to HQ)",
               "url": "https://www.youtube.com/watch?v=2MOc1ofmrS0",
-              "views": 133,
+              "views": 148,
               "prevViews": 108,
               "likes": 2
-            }
-          ]
-        },
-        "itchForum": {
-          "summary": {
-            "ok": 1,
-            "total": 1,
-            "scheduled": 0,
-            "views": 142,
-            "prevViews": 135,
-            "replies": 0
-          },
-          "items": [
-            {
-              "id": "8009886",
-              "label": "itch.io Форум",
-              "url": "https://itch.io/t/8009886/ai-startup-tycoon-cozy-3d-ai-company-sim-free-2-year-browser-demo-windows-lan-co-op",
-              "views": 142,
-              "prevViews": 135,
-              "replies": 0
-            }
-          ]
-        },
-        "dtf": {
-          "summary": {
-            "ok": 1,
-            "total": 1,
-            "scheduled": 0,
-            "views": 788,
-            "prevViews": 785,
-            "likes": 1,
-            "comments": 1,
-            "favorites": 0
-          },
-          "items": [
-            {
-              "id": "5503605",
-              "label": "DTF (Инди)",
-              "url": "https://dtf.ru/5503605",
-              "views": 788,
-              "prevViews": 785,
-              "likes": 1,
-              "comments": 1,
-              "favorites": 0
             }
           ]
         },
@@ -180,7 +180,7 @@
             "ok": 2,
             "total": 2,
             "scheduled": 0,
-            "views": 45,
+            "views": 56,
             "prevViews": 45,
             "likes": 1,
             "retweets": 0,
@@ -192,7 +192,7 @@
               "id": "2137805114719224031",
               "label": "Pinned Video",
               "url": "https://x.com/Reigen_art/status/2137805114719224031",
-              "views": 29,
+              "views": 35,
               "prevViews": 29,
               "likes": 0,
               "retweets": 0,
@@ -203,7 +203,7 @@
               "id": "2137805363626065978",
               "label": "4-Screenshot Grid",
               "url": "https://x.com/Reigen_art/status/2137805363626065978",
-              "views": 16,
+              "views": 21,
               "prevViews": 16,
               "likes": 1,
               "retweets": 0,
@@ -271,10 +271,10 @@
     {
       "id": "rally-point",
       "name": "Rally Point",
-      "totalViews": 2556,
+      "totalViews": 3701,
       "totalViewsPrev": 2362,
       "itch": {
-        "views": 2,
+        "views": 3,
         "prevViews": 2,
         "downloads": 0,
         "prevDownloads": 0,
@@ -287,20 +287,28 @@
       "platforms": {
         "youtube": {
           "summary": {
-            "ok": 2,
-            "total": 2,
+            "ok": 3,
+            "total": 3,
             "scheduled": 0,
-            "views": 2415,
+            "views": 3548,
             "prevViews": 2221,
-            "likes": 15,
+            "likes": 25,
             "err": ""
           },
           "items": [
             {
+              "id": "xBhFmznPOlA",
+              "label": "10 roles, 11 weapons: our first faction ·…",
+              "url": "https://www.youtube.com/watch?v=xBhFmznPOlA",
+              "views": 1130,
+              "prevViews": null,
+              "likes": 10
+            },
+            {
               "id": "PfN502nS1c8",
               "label": "Devlog #2 (Drones vs BTR)",
               "url": "https://www.youtube.com/watch?v=PfN502nS1c8",
-              "views": 1225,
+              "views": 1227,
               "prevViews": 1042,
               "likes": 7
             },
@@ -308,9 +316,46 @@
               "id": "aktw4g1PnsA",
               "label": "Devlog #1 (Bugs & 50 FPS)",
               "url": "https://www.youtube.com/watch?v=aktw4g1PnsA",
-              "views": 1190,
+              "views": 1191,
               "prevViews": 1179,
               "likes": 8
+            }
+          ]
+        },
+        "x": {
+          "summary": {
+            "ok": 2,
+            "total": 2,
+            "scheduled": 0,
+            "views": 150,
+            "prevViews": 139,
+            "likes": 2,
+            "retweets": 0,
+            "replies": 2,
+            "bookmarks": 0
+          },
+          "items": [
+            {
+              "id": "2138149739950690477",
+              "label": "Devlog #1 Video",
+              "url": "https://x.com/Reigen_art/status/2138149739950690477",
+              "views": 19,
+              "prevViews": 14,
+              "likes": 1,
+              "retweets": 0,
+              "replies": 1,
+              "bookmarks": 0
+            },
+            {
+              "id": "2138465884847120614",
+              "label": "Devlog #2 Video",
+              "url": "https://x.com/Reigen_art/status/2138465884847120614",
+              "views": 131,
+              "prevViews": 125,
+              "likes": 1,
+              "retweets": 0,
+              "replies": 1,
+              "bookmarks": 0
             }
           ]
         },
@@ -345,43 +390,6 @@
               "likes": 0,
               "comments": 0,
               "shares": 0
-            }
-          ]
-        },
-        "x": {
-          "summary": {
-            "ok": 2,
-            "total": 2,
-            "scheduled": 0,
-            "views": 139,
-            "prevViews": 139,
-            "likes": 2,
-            "retweets": 0,
-            "replies": 2,
-            "bookmarks": 0
-          },
-          "items": [
-            {
-              "id": "2138149739950690477",
-              "label": "Devlog #1 Video",
-              "url": "https://x.com/Reigen_art/status/2138149739950690477",
-              "views": 14,
-              "prevViews": 14,
-              "likes": 1,
-              "retweets": 0,
-              "replies": 1,
-              "bookmarks": 0
-            },
-            {
-              "id": "2138465884847120614",
-              "label": "Devlog #2 Video",
-              "url": "https://x.com/Reigen_art/status/2138465884847120614",
-              "views": 125,
-              "prevViews": 125,
-              "likes": 1,
-              "retweets": 0,
-              "replies": 1,
-              "bookmarks": 0
             }
           ]
         }
