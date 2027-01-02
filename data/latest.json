@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T09:49:35.095Z",
-  "updatedLabel": "02.01.2027, 16:49:35",
+  "updatedAt": "2027-01-02T12:58:27.642Z",
+  "updatedLabel": "02.01.2027, 19:58:27",
   "studioName": "Vibe Engine Games",
   "timezoneLabel": "Дананг (UTC+7)",
   "socials": {
@@ -40,7 +40,7 @@
     {
       "id": "ai-startup-tycoon",
       "name": "AI Startup Tycoon",
-      "totalViews": 1498,
+      "totalViews": 1511,
       "totalViewsPrev": 1369,
       "itch": {
         "views": 97,
@@ -59,7 +59,7 @@
             "ok": 8,
             "total": 8,
             "scheduled": 0,
-            "views": 404,
+            "views": 415,
             "prevViews": 321,
             "likes": 3,
             "err": ""
@@ -69,7 +69,7 @@
               "id": "NtocwH5wMXw",
               "label": "It's like Game Dev Tycoon, but you build…",
               "url": "https://www.youtube.com/watch?v=NtocwH5wMXw",
-              "views": 74,
+              "views": 77,
               "prevViews": 48,
               "likes": 0
             },
@@ -77,7 +77,7 @@
               "id": "1SbmAq6p4M8",
               "label": "How it works (2 min)",
               "url": "https://www.youtube.com/watch?v=1SbmAq6p4M8",
-              "views": 24,
+              "views": 27,
               "prevViews": 16,
               "likes": 0
             },
@@ -85,7 +85,7 @@
               "id": "Yl4-b302krI",
               "label": "Short #4 (Viral Chatbot)",
               "url": "https://www.youtube.com/watch?v=Yl4-b302krI",
-              "views": 90,
+              "views": 94,
               "prevViews": 89,
               "likes": 1
             },
@@ -117,7 +117,7 @@
               "id": "VA3ODCJ4OZc",
               "label": "Short #2 (Servers & Models)",
               "url": "https://www.youtube.com/watch?v=VA3ODCJ4OZc",
-              "views": 19,
+              "views": 20,
               "prevViews": 19,
               "likes": 0
             },
@@ -136,7 +136,7 @@
             "ok": 1,
             "total": 1,
             "scheduled": 0,
-            "views": 147,
+            "views": 149,
             "prevViews": 135,
             "replies": 0
           },
@@ -145,7 +145,7 @@
               "id": "8009886",
               "label": "itch.io Форум",
               "url": "https://itch.io/t/8009886/ai-startup-tycoon-cozy-3d-ai-company-sim-free-2-year-browser-demo-windows-lan-co-op",
-              "views": 147,
+              "views": 149,
               "prevViews": 135,
               "replies": 0
             }
@@ -271,7 +271,7 @@
     {
       "id": "rally-point",
       "name": "Rally Point",
-      "totalViews": 4524,
+      "totalViews": 4383,
       "totalViewsPrev": 2362,
       "itch": {
         "views": 3,
@@ -290,7 +290,7 @@
             "ok": 4,
             "total": 4,
             "scheduled": 0,
-            "views": 4371,
+            "views": 4380,
             "prevViews": 2221,
             "likes": 32,
             "err": ""
@@ -300,7 +300,7 @@
               "id": "jNio8e_baSc",
               "label": "5 drivable vehicles for our first faction…",
               "url": "https://www.youtube.com/watch?v=jNio8e_baSc",
-              "views": 817,
+              "views": 822,
               "prevViews": null,
               "likes": 6
             },
@@ -308,7 +308,7 @@
               "id": "xBhFmznPOlA",
               "label": "10 roles, 11 weapons: our first faction ·…",
               "url": "https://www.youtube.com/watch?v=xBhFmznPOlA",
-              "views": 1134,
+              "views": 1138,
               "prevViews": null,
               "likes": 11
             },
@@ -327,43 +327,6 @@
               "views": 1192,
               "prevViews": 1179,
               "likes": 8
-            }
-          ]
-        },
-        "x": {
-          "summary": {
-            "ok": 2,
-            "total": 2,
-            "scheduled": 0,
-            "views": 150,
-            "prevViews": 139,
-            "likes": 2,
-            "retweets": 0,
-            "replies": 2,
-            "bookmarks": 0
-          },
-          "items": [
-            {
-              "id": "2138149739950690477",
-              "label": "Devlog #1 Video",
-              "url": "https://x.com/Reigen_art/status/2138149739950690477",
-              "views": 19,
-              "prevViews": 14,
-              "likes": 1,
-              "retweets": 0,
-              "replies": 1,
-              "bookmarks": 0
-            },
-            {
-              "id": "2138465884847120614",
-              "label": "Devlog #2 Video",
-              "url": "https://x.com/Reigen_art/status/2138465884847120614",
-              "views": 131,
-              "prevViews": 125,
-              "likes": 1,
-              "retweets": 0,
-              "replies": 1,
-              "bookmarks": 0
             }
           ]
         },
@@ -398,6 +361,43 @@
               "likes": 0,
               "comments": 0,
               "shares": 0
+            }
+          ]
+        },
+        "x": {
+          "summary": {
+            "ok": 2,
+            "total": 2,
+            "scheduled": 0,
+            "views": 0,
+            "prevViews": 139,
+            "likes": 2,
+            "retweets": 0,
+            "replies": 2,
+            "bookmarks": 0
+          },
+          "items": [
+            {
+              "id": "2138149739950690477",
+              "label": "Devlog #1 Video",
+              "url": "https://x.com/Reigen_art/status/2138149739950690477",
+              "views": null,
+              "prevViews": 14,
+              "likes": 1,
+              "retweets": 0,
+              "replies": 1,
+              "bookmarks": 0
+            },
+            {
+              "id": "2138465884847120614",
+              "label": "Devlog #2 Video",
+              "url": "https://x.com/Reigen_art/status/2138465884847120614",
+              "views": null,
+              "prevViews": 125,
+              "likes": 1,
+              "retweets": 0,
+              "replies": 1,
+              "bookmarks": 0
             }
           ]
         }
